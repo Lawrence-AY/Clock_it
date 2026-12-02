@@ -1,0 +1,9 @@
+{
+  "name": "ClockIt! Time & Attendance",
+  "short_name": "ClockIt!",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#062b87",
+  "background_color": "#f7f9ff",
+  "icons": [{ "src": "/clockit-logo.png", "sizes": "any", "type": "image/png" }]
+}
